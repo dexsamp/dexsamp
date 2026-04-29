@@ -64,8 +64,8 @@ Check pinned repos below for updates 👇
 
 ## 📈 GitHub Stats
 
-![Dex's GitHub stats](https://github-readme-stats.vercel.app/api?username=dex&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dex&layout=compact&theme=tokyonight)
+![Dex's GitHub stats](https://github-readme-stats.vercel.app/api?username=dexsamp&show_icons=true&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dexsamp&layout=compact&theme=tokyonight)
 
 ---
 
